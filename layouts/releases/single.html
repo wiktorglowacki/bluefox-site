@@ -1,0 +1,20 @@
+{{ define "main" }}
+<header class="page-head">
+  <div class="wrap prose-wrap">
+    <p class="crumb"><a href="{{ "releases/" | relURL }}">‹ All releases</a> · {{ .Date.Format "2006-01-02" }}</p>
+    <h1>{{ .Title }}</h1>
+    <p class="page-lead">{{ .Params.summary }}</p>
+  </div>
+</header>
+
+<div class="section">
+  <div class="wrap prose-wrap prose">
+    {{ .Content | replaceRE "<h3([^>]*)>" "<h2$1>" | replaceRE "</h3>" "</h2>" | safeHTML }}
+    <p class="prose-nav">
+      {{ if .Params.downloadable }}<a href="{{ "" | relURL }}#download">Download BlueFox {{ .Params.version }} ›</a>{{ end }}
+      <a href="{{ "releases/" | relURL }}">All releases ›</a>
+      <a href="{{ "guide/" | relURL }}">User Guide ›</a>
+    </p>
+  </div>
+</div>
+{{ end }}

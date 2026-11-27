@@ -1,0 +1,18 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ "" | relURL }}" aria-label="BlueFox home">
+      <picture>
+        <source srcset="{{ "assets/wordmark-light.svg" | relURL }}" media="(prefers-color-scheme: dark)">
+        <img src="{{ "assets/wordmark-dark.svg" | relURL }}" width="108" height="24" alt="BlueFox">
+      </picture>
+      <span class="brand-sub">for MorphOS</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="{{ "" | relURL }}#download">Download</a>
+      <a href="{{ "guide/" | relURL }}"{{ if eq .Section "guide" }} aria-current="page"{{ end }}>Guide</a>
+      <a href="{{ "faq/" | relURL }}"{{ if eq .Section "faq" }} aria-current="page"{{ end }}>FAQ</a>
+      <a href="{{ "releases/" | relURL }}"{{ if eq .Section "releases" }} aria-current="page"{{ end }}>Releases</a>
+      <a href="{{ .Site.Params.repoURL }}" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>

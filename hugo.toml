@@ -1,0 +1,26 @@
+baseURL = "https://bluefox.morphos.me/"
+locale = "en-US"
+title = "BlueFox for MorphOS"
+relativeURLs = true
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "BlueFox is a native PowerPC web browser for MorphOS based on PowerFox Classic, Basilisk, and the UXP engine, with dedicated G4/G5 and AmigaOne X5000 builds."
+  repoURL = "https://github.com/wiktorglowacki/bluefox"
+  releasesURL = "https://github.com/wiktorglowacki/bluefox/releases"
+  issuesURL = "https://github.com/wiktorglowacki/bluefox/issues"
+  upstreamURL = "https://github.com/Jazzzny/powerfox-classic"
+  version = "57.4"
+  releaseDate = "2026-11-27"
+
+[outputs]
+  home = ["HTML"]
+  section = ["HTML", "RSS"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false
+  [markup.highlight]
+    noClasses = false

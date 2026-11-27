@@ -1,0 +1,22 @@
+{{ define "main" }}
+<header class="page-head">
+  <div class="wrap prose-wrap">
+    <h1>{{ .Title }}</h1>
+    <p class="page-lead">{{ .Description }} · <a href="{{ "releases/index.xml" | relURL }}">RSS feed</a></p>
+  </div>
+</header>
+
+<div class="section">
+  <div class="wrap prose-wrap">
+    {{ range .Pages.ByDate.Reverse }}
+    <article class="release-entry">
+      <div class="release-head">
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+      </div>
+      <div class="prose">{{ .Content }}</div>
+    </article>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

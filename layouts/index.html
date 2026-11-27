@@ -1,0 +1,81 @@
+{{ define "main" }}
+{{ $rel := hugo.Data.releases.latest }}
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <img class="hero-mark" src="{{ "assets/bluefox-hero.png" | relURL }}" width="200" height="200" alt="BlueFox emblem" fetchpriority="high">
+    <h1>BlueFox for MorphOS</h1>
+    <p class="hero-lead">
+      A native PowerPC web browser for MorphOS, based on PowerFox Classic, Basilisk, and the UXP engine. Available in dedicated builds for G4/G5 and AmigaOne X5000.
+    </p>
+    <p class="hero-links">
+      <a class="link-primary" href="#download">Download {{ $rel.version }} ›</a>
+      <a href="{{ $rel.notesURL | relURL }}">What’s new ›</a>
+      <a href="{{ "guide/" | relURL }}">User guide ›</a>
+    </p>
+  </div>
+</section>
+
+<section class="section" id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <h2 id="features-title">Features</h2>
+    <div class="feature-cols">
+      <ul class="feature-list">
+        <li>Modern UXP web engine with TLS 1.3 security, strong modern site support, and classic add-on compatibility.</li>
+        <li>PowerPC JavaScript JIT for fast browsing on G4, G5, and AmigaOne X5000.</li>
+        <li>Hardware-accelerated page rendering on Radeon R300, R500, and R600 cards, with automatic software fallback.</li>
+        <li>Fast WebGL 3D graphics rendered directly on the GPU.</li>
+        <li>HTML5 audio and video playback via FFmpeg and AHI, keeping the screen blanker paused while videos play.</li>
+      </ul>
+      <ul class="feature-list">
+        <li>Built-in YouTube Lite mode to strip clutter and optionally hide comments, Shorts, and live chat.</li>
+        <li>Native MorphOS look and feel: Workbench launch, standard R&#8209;Amiga shortcuts, ASL file picker, and MUI dialogs.</li>
+        <li>Ambient drag and drop, AppIcon iconification, text and image copy/paste, and local AmigaDOS paths in the address bar.</li>
+        <li>Single-instance launching (links open in your active window) and ARexx control via <code>BLUEFOX.1</code>.</li>
+        <li>Print Preview, Save to PDF, <code>PS:</code>/<code>PRINTER:</code> output, direct network printing, and instant website dark mode.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="download" aria-labelledby="download-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="download-title">Download</h2>
+      <p class="section-meta">Version {{ $rel.version }} · {{ $rel.date }} · <a href="{{ .Site.Params.releasesURL }}" rel="noopener">All releases &amp; checksums on GitHub ›</a></p>
+    </div>
+
+    <div class="download-list">
+      {{ range $rel.builds }}
+      <div class="dl-row">
+        <div class="dl-info">
+          <h3>{{ .name }}</h3>
+          <p class="dl-target">{{ .target }}</p>
+          <p class="dl-note">{{ .note }}</p>
+        </div>
+        <div class="dl-action">
+          <code class="dl-file">{{ .filename }}</code>
+          <a class="dl-link" href="{{ .downloadURL }}" rel="noopener">Download {{ $rel.version }} ›</a>
+        </div>
+      </div>
+      {{ end }}
+    </div>
+
+    <p class="section-footnote">
+      Extract the archive into any writable drawer, such as <code>Work:Apps/BlueFox</code>, and launch <code>bluefox</code> from Ambient or Shell. Profiles stay inside <code>PROGDIR:Profiles</code>, and nothing is written to <code>MOSSYS:</code>.
+    </p>
+  </div>
+</section>
+
+<section class="section" id="facts" aria-labelledby="facts-title">
+  <div class="wrap">
+    <h2 id="facts-title">Good to Know</h2>
+    <ul class="facts-list">
+      <li><strong>Choose the right download:</strong> The X5000 build is tuned specifically for the e5500 processor and will not run on G4 or G5 systems.</li>
+      <li><strong>Streaming &amp; video calls:</strong> Copy-protected streaming services (such as Netflix and Spotify Web) and browser voice or video calls (WebRTC) are not supported. Standard HTML5 video sites such as YouTube play normally.</li>
+      <li><strong>3D graphics on Radeon R500:</strong> Complex WebGL scenes that exceed Radeon R500 or TinyGL hardware limits may appear incomplete or be skipped cleanly rather than freezing the browser.</li>
+      <li><strong>Upgrading:</strong> Close BlueFox and replace the files in your drawer while leaving <code>PROGDIR:Profiles</code> untouched. See the <a href="{{ "faq/" | relURL }}">FAQ</a> and <a href="{{ "guide/" | relURL }}">User Guide</a> for more details.</li>
+    </ul>
+  </div>
+</section>
+{{ end }}
