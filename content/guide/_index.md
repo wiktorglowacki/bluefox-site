@@ -4,9 +4,9 @@ description: "Installation, build selection, keyboard shortcuts, network printin
 outputs: ["HTML"]
 ---
 
-## 1. Choosing the Right Build
+## 1. Requirements and Choosing the Right Build
 
-BlueFox ships two dedicated MorphOS builds:
+BlueFox requires **MorphOS 3.20 or newer** (**MorphOS 3.21** recommended) and ships two dedicated MorphOS builds:
 
 - **G4 / AltiVec:** For PowerMac G4 and G5, PowerBook G4, Mac mini G4, iBook G4, and Pegasos II, with automatic AltiVec acceleration.
 - **X5000 / e5500:** Exclusively for AmigaOne X5000/20 and X5000/40. Tuned for the e5500 processor; do not run this binary on G4 or G5 machines.

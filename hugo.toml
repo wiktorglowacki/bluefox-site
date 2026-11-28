@@ -11,8 +11,8 @@ disableKinds = ["taxonomy", "term"]
   releasesURL = "https://github.com/wiktorglowacki/bluefox/releases"
   issuesURL = "https://github.com/wiktorglowacki/bluefox/issues"
   upstreamURL = "https://github.com/Jazzzny/powerfox-classic"
-  version = "57.4"
-  releaseDate = "2026-11-27"
+  version = "57.4.1"
+  releaseDate = "2026-11-28"
 
 [outputs]
   home = ["HTML"]

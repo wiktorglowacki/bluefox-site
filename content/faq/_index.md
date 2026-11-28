@@ -4,9 +4,9 @@ description: "Choosing the right build, upgrading safely, keyboard shortcuts, ne
 outputs: ["HTML"]
 ---
 
-## Which build should I download?
+## Which MorphOS version and build do I need?
 
-BlueFox comes in two builds so each MorphOS machine gets the best speed:
+BlueFox requires **MorphOS 3.20 or newer** (**MorphOS 3.21** recommended, for `timer.device` V52 support) and comes in two builds so each MorphOS machine gets the best speed:
 
 - **G4 / AltiVec** for PowerMac G4 and G5, PowerBook, Mac mini, iBook, and Pegasos II.
 - **X5000 / e5500** for AmigaOne X5000/20 and X5000/40 only. Do not run this build on G4 or G5 machines.
