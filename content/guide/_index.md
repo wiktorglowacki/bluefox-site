@@ -6,7 +6,9 @@ outputs: ["HTML"]
 
 ## 1. Requirements and Choosing the Right Build
 
-BlueFox requires **MorphOS 3.20 or newer** (**MorphOS 3.21** recommended) and ships two dedicated MorphOS builds:
+BlueFox requires **MorphOS 3.20 or newer** (**MorphOS 3.21** recommended) and **1 GB of RAM** (**768 MB minimum**). For reliable HTTPS and website logins, make sure your clock and timezone are set in **System Preferences → Time** (with automatic NTP time sync enabled).
+
+BlueFox ships two dedicated MorphOS builds:
 
 - **G4 / AltiVec:** For PowerMac G4 and G5, PowerBook G4, Mac mini G4, iBook G4, and Pegasos II, with automatic AltiVec acceleration.
 - **X5000 / e5500:** Exclusively for AmigaOne X5000/20 and X5000/40. Tuned for the e5500 processor; do not run this binary on G4 or G5 machines.

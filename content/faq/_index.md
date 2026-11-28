@@ -6,10 +6,14 @@ outputs: ["HTML"]
 
 ## Which MorphOS version and build do I need?
 
-BlueFox requires **MorphOS 3.20 or newer** (**MorphOS 3.21** recommended) and comes in two builds so each MorphOS machine gets the best speed:
+BlueFox requires **MorphOS 3.20 or newer** (**MorphOS 3.21** recommended) and **1 GB of RAM** (**768 MB minimum**). It comes in two builds so each MorphOS machine gets the best speed:
 
 - **G4 / AltiVec** for PowerMac G4 and G5, PowerBook, Mac mini, iBook, and Pegasos II.
 - **X5000 / e5500** for AmigaOne X5000/20 and X5000/40 only. Do not run this build on G4 or G5 machines.
+
+## Why do HTTPS websites show certificate errors or login issues?
+
+Secure websites check your system's UTC clock to verify certificates and login tokens. Make sure your date, time, and timezone are set properly in **System Preferences → Time** (and enable automatic NTP time sync, especially on older Macs with a dead clock battery).
 
 ## How do I upgrade without losing bookmarks or logins?
 
