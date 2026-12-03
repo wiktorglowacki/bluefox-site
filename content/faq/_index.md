@@ -21,7 +21,7 @@ Close BlueFox and replace the application files in your drawer while leaving `PR
 
 ## What keyboard shortcuts does BlueFox use?
 
-Standard MorphOS `R-Amiga` shortcuts (`R-Amiga+T`, `W`, `L`, `F`, `C`, `V`, `X`, `Z`, `P`, `Q`), matching Ambient and Wayfarer. `L-Amiga` stays free for system hotkeys and `Alt` keeps dead keys working normally.
+Standard MorphOS `R-Amiga` shortcuts (`R-Amiga+T`, `W`, `L`, `F`, `C`, `V`, `X`, `Z`, `P`, `Q`), matching Ambient and Wayfarer. `L-Amiga` also works for browser shortcuts on laptops with a single Command/Amiga key, while `Alt` keeps dead keys working normally.
 
 ## How do I add a network printer?
 

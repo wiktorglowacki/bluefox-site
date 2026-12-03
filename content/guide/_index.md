@@ -35,7 +35,7 @@ BlueFox follows standard MorphOS desktop conventions:
 | Full-screen | `F11` |
 | Quit BlueFox | `R-Amiga + Q` |
 
-`L-Amiga` stays free for MorphOS system hotkeys, `Alt` stays free for keymap dead keys, and `Ctrl` text-editing shortcuts work normally.
+`L-Amiga` also works for browser shortcuts (helpful on PowerBook and iBook keyboards), `Alt` stays free for keymap dead keys, and `Ctrl` text-editing shortcuts work normally. BlueFox also uses MorphOS's top screenbar for menus by default, with an option in Preferences to show an in-window menu bar instead.
 
 ## 4. Printing and Direct Network Printers
 
